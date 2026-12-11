@@ -3,7 +3,7 @@
 	"folder": "gm82",
 	"version": "1.0",
 	"author": "Floogle && renex",
-	"date": "17/11/2026",
+	"date": "11/12/2026",
 	"license": "Free to use, also for commercial games.",
 	"description": "Part of the standard Game Maker 8.2 distribution. This extension package upgrades Game Maker to DirectX version 9.0, providing extended render state control and HLSL9 shaders.",
 	"helpfile": "",
@@ -68,6 +68,19 @@
 					"helpline": "argb_make_color(color,alpha)",
 					"hidden": false,
 					"argtypes": [
+						2,
+						2
+					],
+					"returntype": 2
+				},
+				{
+					"name": "buffer_surface_coord",
+					"extname": "",
+					"calltype": 12,
+					"helpline": "buffer_surface_coord(x,y,width)",
+					"hidden": false,
+					"argtypes": [
+						2,
 						2,
 						2
 					],

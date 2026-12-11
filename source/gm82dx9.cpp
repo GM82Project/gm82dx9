@@ -94,6 +94,15 @@ GMREAL argb_make_color(double color, double alpha) {
     return (double)((((int)(alpha*0xff))<<24)|(((col & 0xff0000)>>16) + ((col & 0x0000ff)<<16) + (col & 0x00ff00)));
 }
 
+GMREAL buffer_surface_coord(double x, double y, double width) {
+    ///buffer_surface_coord(x,y,width)
+    //x,y: coordinate
+    //width: width of the surface
+    //Returns the byte address of a pixel in a buffer that contains surface data with the specified width.
+    
+    return (double)(((int)x + (int)y * (int)width) * 4);
+}
+
 GMREAL color_to_d3dcolor(double color, double alpha) {
     ///color_to_d3dcolor(color,alpha)
     //color: gm color value.
